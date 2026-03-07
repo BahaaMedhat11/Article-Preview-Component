@@ -18,7 +18,7 @@ The component should allow users to:
 ### Links
 
 - Solution URL: [GitHub Repository](https://github.com/BahaaMedhat1/Article-Preview-Component)
-- Live Site URL: [Live Demo](https://article-preview-component-ten-phi.vercel.app/)
+- Live Site URL: [Live Demo](https://bahaamedhat1.github.io/Article-Preview-Component/)
 
 ## My Process
 
